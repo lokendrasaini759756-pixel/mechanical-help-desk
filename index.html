@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mechanical Help Desk - Multi-brand car repair, maintenance and roadside assistance in Malakhera near Lakshmangarh Chauraya.">
+<meta name="theme-color" content="#101820">
+<title>Mechanical Help Desk | Car Repair & Service</title>
+<style>
+:root{--ink:#101820;--ink2:#18232d;--yellow:#ffbf24;--white:#fff;--muted:#aab4be;--line:#293743}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7f9;color:#17212a;line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--ink);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #26333d}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px;line-height:1.05}.logo{width:43px;height:43px;border-radius:12px;background:var(--yellow);color:#111;display:grid;place-items:center;font-size:24px}
+.brand small{display:block;color:var(--yellow);font-size:11px;letter-spacing:2px;margin-top:5px}
+nav{display:flex;align-items:center;gap:22px;font-size:14px;color:#e6ebef}nav a:hover{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--yellow);color:#151515;font-weight:800;padding:13px 19px;border-radius:9px;border:0;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.outline{background:transparent;border:1px solid var(--yellow);color:var(--yellow)}
+.hero{background:linear-gradient(110deg,rgba(10,17,23,.96),rgba(10,17,23,.78)),url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:92px 0 86px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.eyebrow{color:var(--yellow);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;margin:14px 0 18px;letter-spacing:-1.5px}h1 span{color:var(--yellow)}.hero p{font-size:18px;color:#d4dce2;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.hero-card{background:rgba(24,35,45,.9);border:1px solid #43505a;padding:25px;border-radius:18px;box-shadow:0 20px 55px #0005}
+.hero-card h3{margin:0 0 15px;color:var(--yellow)}.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px}.quick div{background:#24313b;padding:13px;border-radius:10px}.quick b{display:block;color:white}.quick small{color:#c1cbd3}
+section{padding:70px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.section-head .eyebrow{color:#a36e00}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:8px 0 10px;color:#121d26}.section-head p{color:#66727d;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;border:1px solid #e4e9ed;border-radius:14px;padding:23px;box-shadow:0 8px 25px #17212a08}.service .ico{width:48px;height:48px;background:#fff4d4;border-radius:12px;display:grid;place-items:center;font-size:24px}.service h3{margin:13px 0 5px}.service p{margin:0;color:#697680;font-size:14px}
+.dark{background:var(--ink);color:white}.dark .section-head h2{color:white}.dark .section-head p{color:#b7c1c9}.dark .section-head .eyebrow{color:var(--yellow)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.why{border:1px solid var(--line);padding:20px;border-radius:13px}.why b{display:block;color:var(--yellow);font-size:18px;margin-bottom:5px}.why span{color:#c2cbd2;font-size:14px}
+.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.contact-panel{background:var(--ink);color:white;border-radius:16px;padding:26px}.contact-panel h3{color:var(--yellow);margin-top:0}.contact-line{padding:13px 0;border-bottom:1px solid #34414b}.contact-line small{display:block;color:#aeb9c2}.contact-line a{font-weight:700}
+form{background:white;padding:27px;border:1px solid #e3e8ec;border-radius:16px;box-shadow:0 10px 30px #17212a0a}
+label{display:block;font-size:13px;font-weight:700;margin:0 0 6px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #d6dee4;border-radius:8px;font:inherit;margin-bottom:15px;background:#fff;color:#17212a}textarea{min-height:95px;resize:vertical}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.note{font-size:12px;color:#6c7882;margin-top:10px}
+footer{background:#0b1218;color:#c3cbd1;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:20;background:#20c66b;color:white;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:0 7px 25px #0003}
+@media(max-width:800px){nav{display:none}.hero{padding:68px 0}.hero-grid,.booking-grid{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.services{grid-template-columns:1fr}.quick{grid-template-columns:1fr 1fr}.form-row{grid-template-columns:1fr}.nav{height:68px}.hero p{font-size:16px}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">⚙</span><span>MECHANICAL<small>HELP DESK</small></span></a>
+  <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#about">Why Us</a><a href="#booking">Book Service</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#booking">Book Now</a>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Multi-brand car care • Malakhera</div>
+   <h1>Your Car.<br><span>Our Responsibility.</span></h1>
+   <p>Complete car repair, maintenance and care for all major car brands — with helpful service and easy booking.</p>
+   <div class="actions"><a class="btn" href="#booking">Book a Service</a><a class="btn outline" href="https://wa.me/919785312977?text=Hello%20Mechanical%20Help%20Desk%2C%20I%20want%20to%20enquire%20about%20car%20service." target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="hero-card">
+   <h3>CAR CARE, MADE EASY</h3>
+   <div class="quick">
+    <div><b>All Brands</b><small>Multi-brand support</small></div>
+    <div><b>Expert Care</b><small>Repair & maintenance</small></div>
+    <div><b>Easy Booking</b><small>Website + WhatsApp</small></div>
+    <div><b>Local Service</b><small>Malakhera area</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">What we do</div><h2>Complete Car Repairing Facilities</h2><p>Choose the service you need. For availability and pricing, contact us directly.</p></div>
+  <div class="services">
+   <article class="service"><div class="ico">🔧</div><h3>Engine Repair</h3><p>Engine inspection, diagnosis and repair support.</p></article>
+   <article class="service"><div class="ico">❄️</div><h3>Car AC Service</h3><p>AC check-up, cooling issue diagnosis and repair.</p></article>
+   <article class="service"><div class="ico">🛞</div><h3>Tyres & Alignment</h3><p>Tyre inspection, wheel balancing and alignment enquiries.</p></article>
+   <article class="service"><div class="ico">🛑</div><h3>Brake & Clutch</h3><p>Brake, clutch and related system inspection.</p></article>
+   <article class="service"><div class="ico">🔋</div><h3>Battery & Electrical</h3><p>Battery, lights, wiring and electrical troubleshooting.</p></article>
+   <article class="service"><div class="ico">🎨</div><h3>Denting & Painting</h3><p>Bodywork, dent repair and paint service enquiries.</p></article>
+   <article class="service"><div class="ico">🧰</div><h3>General Service</h3><p>Periodic maintenance, oil change and vehicle check-up.</p></article>
+   <article class="service"><div class="ico">⚙️</div><h3>Suspension & Gearbox</h3><p>Suspension, steering and transmission inspection.</p></article>
+   <article class="service"><div class="ico">🚘</div><h3>Car Wash & Detailing</h3><p>Vehicle cleaning and detailing service enquiries.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="about">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Why choose us</div><h2>Car Care You Can Count On</h2><p>One convenient point of contact for your car service needs.</p></div>
+  <div class="why-grid">
+   <div class="why"><b>Multi-brand</b><span>Service enquiries for cars from all major manufacturers.</span></div>
+   <div class="why"><b>Easy Contact</b><span>Call or message us directly on WhatsApp.</span></div>
+   <div class="why"><b>Simple Booking</b><span>Send your car and service details using the form.</span></div>
+   <div class="why"><b>Local Support</b><span>Find us near Lakshmangarh Chauraya, Malakhera.</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="booking">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Get started</div><h2>Book Your Car Service</h2><p>Fill in your details. Your booking request will open in WhatsApp for you to send.</p></div>
+  <div class="booking-grid">
+   <aside class="contact-panel" id="contact">
+    <h3>Mechanical Help Desk</h3>
+    <div class="contact-line"><small>Call / WhatsApp</small><a href="tel:+919785312977">+91 97853 12977</a></div>
+    <div class="contact-line"><small>Location</small><strong>Malakhera, near Lakshmangarh Chauraya</strong></div>
+    <div class="contact-line"><small>Vehicle coverage</small><strong>All major car brands</strong></div>
+    <p style="font-size:13px;color:#bdc7cf">Please contact us to confirm service availability, appointment timing and estimated charges.</p>
+    <a class="btn" style="width:100%;margin-top:10px" href="https://wa.me/919785312977" target="_blank" rel="noopener">Chat on WhatsApp</a>
+   </aside>
+   <form id="bookingForm">
+    <div class="form-row">
+     <div><label for="customer">Your Name *</label><input id="customer" required placeholder="Enter your name"></div>
+     <div><label for="phone">Mobile Number *</label><input id="phone" required type="tel" pattern="[0-9+\-\s]{10,15}" placeholder="Your phone number"></div>
+    </div>
+    <div class="form-row">
+     <div><label for="car">Car Brand / Model *</label><input id="car" required placeholder="e.g. Maruti Swift"></div>
+     <div><label for="service">Required Service *</label><select id="service" required><option value="">Select service</option><option>General Service / Oil Change</option><option>Engine Repair</option><option>Car AC Service</option><option>Brake / Clutch</option><option>Tyres / Wheel Alignment</option><option>Battery / Electrical</option><option>Denting / Painting</option><option>Suspension / Gearbox</option><option>Car Wash / Detailing</option><option>Other / Not Sure</option></select></div>
+    </div>
+    <div class="form-row">
+     <div><label for="date">Preferred Date</label><input id="date" type="date"></div>
+     <div><label for="time">Preferred Time</label><select id="time"><option value="">Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+    </div>
+    <label for="details">Problem / Additional Details</label><textarea id="details" placeholder="Describe the issue with your car (optional)"></textarea>
+    <button class="btn" style="width:100%;font-size:16px" type="submit">Send Booking Request on WhatsApp</button>
+    <div class="note">This form does not take online payment or store your information. WhatsApp will open with your request; tap Send to submit it.</div>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><div><strong>MECHANICAL HELP DESK</strong><br><small>Car Repair & Service Centre</small></div><div><small>Malakhera, near Lakshmangarh Chauraya<br>WhatsApp: +91 97853 12977</small></div><div><small>© <span id="year"></span> Mechanical Help Desk</small></div></div></footer>
+<a class="float-wa" href="https://wa.me/919785312977?text=Hello%20Mechanical%20Help%20Desk" target="_blank" rel="noopener">☏ WhatsApp</a>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit', function(e){
+ e.preventDefault();
+ const val = id => document.getElementById(id).value.trim();
+ const message = [
+  'Hello Mechanical Help Desk, I want to book a car service.',
+  'Name: ' + val('customer'),
+  'Mobile: ' + val('phone'),
+  'Car: ' + val('car'),
+  'Service: ' + val('service'),
+  'Preferred date: ' + (val('date') || 'Not specified'),
+  'Preferred time: ' + (val('time') || 'Any time'),
+  'Details: ' + (val('details') || 'Not provided')
+ ].join('\n');
+ window.open('https://wa.me/919785312977?text=' + encodeURIComponent(message), '_blank');
+});
+</script>
+</body>
+</html>
